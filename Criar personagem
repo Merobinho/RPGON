@@ -1,0 +1,22 @@
+<h2>Criar personagem</h2>
+
+<input placeholder="Nome do personagem">
+<input type="password" placeholder="Senha">
+<input type="password" placeholder="Confirmar senha">
+
+<h3>Classe</h3>
+
+<select>
+<option>Mago</option>
+<option>Guerreiro</option>
+<option>Arqueiro</option>
+<option>Clérigo</option>
+</select>
+
+<button onclick="create()">Criar</button>
+
+<script>
+function create(){
+    window.location = "game.html"
+}
+</script>
